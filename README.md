@@ -1,5 +1,8 @@
 ### 你好，我是云途 👋 Hi, I’m Yuntu.
 
+这是我在 2026 年为南京天奇云途网络科技有限公司创建的官方 GitHub 账号。<br>
+I created this official GitHub account for Yuntu Tech in 2026.
+
 我做 AI 实战课程，也为内容创作者开发软件和 Skills。从找选题、提字幕到整理素材，我把自己常用的做法写成教程，做成工具。  
 I teach AI through hands-on projects and build tools for creators to research topics, transcribe videos and organize footage.
 
