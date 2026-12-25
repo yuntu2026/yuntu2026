@@ -13,10 +13,17 @@ I build desktop apps for creators, write standalone skills for AI assistants lik
 
 ## 我的作品 · My Products
 
+### 有趣的项目 · Fun Projects
+
 | 项目 · Project | 用途 · What it does | 类型 | Stars |
 | :--- | :--- | :---: | :---: |
 | [**角色光标工坊**<br>Cursor Skin](https://github.com/yuntu2026/yt-cursor-skin) | 从 16 种画风中选一种，把照片做成一套 Windows 光标。<br>Turn a photo into a Windows cursor set in one of 16 styles. | Skill | ![Stars](https://img.shields.io/github/stars/yuntu2026/yt-cursor-skin?style=flat&label=Stars) |
 | [**键鼠桌宠工坊**<br>Keyboard Pet](https://github.com/yuntu2026/yt-keyboard-pet) | 把人物或猫咪照片做成会跟着你打字的桌宠。<br>Create a desktop companion that types along with you. | Skill | ![Stars](https://img.shields.io/github/stars/yuntu2026/yt-keyboard-pet?style=flat&label=Stars) |
+
+### 实用工具 · Practical Tools
+
+| 项目 · Project | 用途 · What it does | 类型 | Stars |
+| :--- | :--- | :---: | :---: |
 | [**抖音入库工具**<br>Douyin Archive](https://github.com/yuntu2026/yt-douyin-archive) | 在本地批量转写抖音视频，把逐字稿和原链接存入飞书多维表格。<br>Transcribe Douyin videos locally and save transcripts and links to Feishu Base. | 软件 | ![Stars](https://img.shields.io/github/stars/yuntu2026/yt-douyin-archive?style=flat&label=Stars) |
 
 ## 使用与分享 · Use and sharing
