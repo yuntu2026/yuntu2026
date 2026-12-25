@@ -8,7 +8,7 @@ I build desktop apps for creators, write standalone skills for AI assistants lik
 
 [云途官网 · Website](https://www.yuntuagi.cn/)　·　[抖音 · Douyin](https://www.douyin.com/user/MS4wLjABAAAARTaXpgvzL9fCHbyf2s-ki45kRmplopfHfecbYAq37gWC4S-kOZ0-JXKtwb4SKEoy)
 
-📬 邮箱 · Email　[yuntu961@gmail.com](mailto:yuntu961@gmail.com)  
+📬 邮箱 · Email　[vitchen233@outlook.com](mailto:vitchen233@outlook.com)  
 💬 微信 · WeChat　`TQwendao`
 
 <p align="center"><a href="https://www.yuntuagi.cn/"><img src="assets/yuntu.svg" width="460" alt="云途官网 · Yuntu Tech · www.yuntuagi.cn"></a></p>
