@@ -21,11 +21,11 @@ I build desktop apps for creators, write standalone skills for AI assistants lik
 
 ## 使用与分享 · Use and sharing
 
-我看到有人把我免费分享的 Skill 拿去卖。大家可以直接从上面的项目链接免费下载原版。欢迎学习、修改，也欢迎保留署名和许可后免费分享。<br>
-I’ve seen people resell Skills I share for free. You can download the originals directly from the projects above. You’re welcome to learn from them, adapt them and share them for free with attribution and the license.
+本页原创内容采用 [MIT 协议](LICENSE.txt)。我的免费开源项目欢迎大家修改、商用和接单，具体以各项目随附许可为准。<br>
+Original content on this page is available under the [MIT License](LICENSE.txt). Check each project's license for the terms that apply to its code and assets.
 
-本页原创内容适用[云途非商业源码许可 1.1](LICENSE.txt)。<br>
-The [Yuntu Noncommercial Source License 1.1](LICENSE.txt) covers my original content on this page.
+如果有哪个工具帮你赚到了钱，欢迎回来告诉我一声。我也挺想知道，大家用它做出了什么有意思的东西。如果觉得好用，欢迎给项目点个 Star。<br>
+If a tool helped you earn some money, I’d love to hear what you made with it. Stars are always welcome.
 
 ---
 
