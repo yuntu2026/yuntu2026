@@ -20,6 +20,7 @@ I build desktop apps for creators, write standalone skills for AI assistants lik
 | [**角色光标工坊**<br>Cursor Skin](https://github.com/yuntu2026/yt-cursor-skin) | 从 16 种画风中选一种，把照片做成一套 Windows 光标。<br>Turn a photo into a Windows cursor set in one of 16 styles. | Skill | ![Stars](https://img.shields.io/github/stars/yuntu2026/yt-cursor-skin?style=flat&label=Stars) |
 | [**键鼠桌宠工坊**<br>Keyboard Pet](https://github.com/yuntu2026/yt-keyboard-pet) | 把人物或猫咪照片做成会跟着你打字的桌宠。<br>Create a desktop companion that types along with you. | Skill | ![Stars](https://img.shields.io/github/stars/yuntu2026/yt-keyboard-pet?style=flat&label=Stars) |
 | [**微信表情工坊**<br>WeChat Sticker Maker](https://github.com/yuntu2026/yt-emoji-maker) | 把人物或宠物照片做成 16 张微信表情，有字、无字各一套。<br>Turn a photo of a person or pet into 16 WeChat stickers, with and without captions. | Skill | ![Stars](https://img.shields.io/github/stars/yuntu2026/yt-emoji-maker?style=flat&label=Stars) |
+| [**输入法皮肤工坊**<br>IME Skin Maker](https://github.com/yuntu2026/yt-ime-skin) | 用照片或插画制作搜狗拼音动态皮肤、微软拼音背景和安卓键盘设计。<br>Turn a photo or illustration into an animated Sogou Pinyin skin, a Microsoft Pinyin background, and an Android keyboard design. | Skill | ![Stars](https://img.shields.io/github/stars/yuntu2026/yt-ime-skin?style=flat&label=Stars) |
 
 ### 实用工具 · Practical Tools
 
